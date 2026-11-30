@@ -17,9 +17,6 @@ WORKSPACE_DIR="${WORKSPACE_DIR:-$HOME/workspace}"
 
 # Exclusions for development projects
 WORKSPACE_EXCLUDES=(
-    # Version control
-    '.git'
-
     # Node.js / JavaScript
     'node_modules'
     '.npm'
